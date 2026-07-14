@@ -1,0 +1,98 @@
+.contact {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 50px 24px 30px;
+}
+
+.terminal {
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.panel-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-panel-raised);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+.panel-label__file { color: var(--text-secondary); }
+.panel-label__badge {
+  color: var(--good);
+  background: rgba(79, 209, 165, 0.12);
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.terminal__body {
+  padding: 26px 28px 32px;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.line {
+  margin: 0 0 10px;
+  color: var(--text-primary);
+}
+
+.prompt {
+  color: var(--good);
+  margin-right: 8px;
+}
+
+.output {
+  color: var(--text-secondary);
+  margin: 0 0 20px;
+  padding-left: 20px;
+}
+
+.contact-list {
+  display: grid;
+  gap: 10px;
+}
+
+.contact-item {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.contact-item__label {
+  color: var(--text-dim);
+  min-width: 90px;
+}
+
+.contact-item__value {
+  color: var(--text-primary);
+}
+
+.link {
+  color: var(--info);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  &:hover { border-bottom-color: var(--info); }
+}
+
+.cursor {
+  display: inline-block;
+  color: var(--accent);
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.footer {
+  text-align: center;
+  margin-top: 34px;
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+}

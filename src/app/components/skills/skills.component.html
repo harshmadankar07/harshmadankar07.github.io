@@ -1,0 +1,20 @@
+<section id="skills" class="skl">
+  <div class="section-head">
+    <span class="section-head__tag">04</span>
+    <h2 class="section-head__title">skills<span class="ext">.css</span></h2>
+    <p class="section-head__sub">Computed styles, inspected.</p>
+  </div>
+
+  <div class="inspector">
+    <div class="group" *ngFor="let g of groups">
+      <p class="group__selector">{{ g.selector }} {{ '{' }}</p>
+      <div class="group__props">
+        <div class="prop" *ngFor="let item of g.items">
+          <span class="prop__key">{{ item.key }}</span><span class="prop__colon">:</span>
+          <span class="prop__value">{{ item.label }};</span>
+        </div>
+      </div>
+      <p class="group__close">{{ '}' }}</p>
+    </div>
+  </div>
+</section>

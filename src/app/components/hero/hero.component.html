@@ -1,0 +1,47 @@
+<section id="overview" class="hero">
+  <div class="hero__panel">
+    <div class="panel-label">
+      <span class="panel-label__file">overview.ts</span>
+      <span class="panel-label__badge">no errors</span>
+    </div>
+
+    <div class="hero__body">
+      <p class="hero__eyebrow"><span class="kw">const</span> role <span class="op">=</span> <span class="str">"Angular Developer"</span>;</p>
+
+      <h1 class="hero__name">Harsh Madankar</h1>
+
+      <p class="hero__tagline">
+        I build fast, maintainable Angular applications — from reusable component
+        systems to the caching layer underneath them.
+      </p>
+
+      <p class="hero__desc">
+        Associate Software Engineer based in Nagpur, currently shipping CRM and ERP
+        features in Angular, TypeScript, and RxJS. I care as much about how an app
+        <em>feels</em> to use as how clean the component tree is underneath.
+      </p>
+
+      <div class="hero__cta">
+        <button class="btn btn--primary" (click)="scrollTo('projects')">View projects</button>
+        <button class="btn btn--ghost" (click)="scrollTo('contact')">Get in touch</button>
+        <button type="button" class="btn btn--outline" (click)="downloadResume()">
+          ↓ Download résumé
+        </button>
+      </div>
+
+      <ul class="hero__metrics" aria-label="Performance focus areas">
+        <li *ngFor="let m of focusMetrics">
+          <span class="dot"></span>
+          <span class="metric-label">{{ m.label }}</span>
+          <span class="metric-value">{{ m.value }}</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="hero__meta" aria-hidden="true">
+    <!-- <span class="line-num">01</span> -->
+    <span class="location">📍 Nagpur, Maharashtra, India</span>
+    <span class="status"><span class="status__dot"></span>Open to new opportunities</span>
+  </div>
+</section>

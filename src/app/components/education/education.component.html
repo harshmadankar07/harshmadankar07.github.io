@@ -1,0 +1,29 @@
+<section id="education" class="edu">
+  <div class="edu__col">
+    <div class="section-head">
+      <span class="section-head__tag">06</span>
+      <h2 class="section-head__title">education</h2>
+    </div>
+    <div class="edu__list">
+      <div class="edu-item" *ngFor="let e of education">
+        <p class="edu-item__degree">{{ e.degree }}</p>
+        <p class="edu-item__school">{{ e.school }}</p>
+        <p class="edu-item__meta">{{ e.year }} · {{ e.score }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="edu__col">
+    <div class="section-head">
+      <span class="section-head__tag">07</span>
+      <h2 class="section-head__title">certifications</h2>
+    </div>
+    <div class="edu__list">
+      <div class="edu-item" *ngFor="let c of certifications">
+        <p class="edu-item__degree">{{ c.name }}</p>
+        <p class="edu-item__school">{{ c.issuer }}</p>
+        <p class="edu-item__detail">{{ c.detail }}</p>
+      </div>
+    </div>
+  </div>
+</section>

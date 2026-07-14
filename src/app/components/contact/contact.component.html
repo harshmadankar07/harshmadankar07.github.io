@@ -1,0 +1,28 @@
+<section id="contact" class="contact">
+  <div class="terminal">
+    <div class="panel-label">
+      <span class="panel-label__file">contact.sh</span>
+      <span class="panel-label__badge">exit 0</span>
+    </div>
+
+    <div class="terminal__body">
+      <p class="line"><span class="prompt">$</span> whoami</p>
+      <p class="line output">harsh-madankar — angular developer, open to work</p>
+
+      <p class="line"><span class="prompt">$</span> cat contact.json</p>
+      <div class="output contact-list">
+        <div class="contact-item" *ngFor="let l of links">
+          <span class="contact-item__label">{{ l.label }}</span>
+          <a *ngIf="l.href" class="contact-item__value link" [href]="l.href">{{ l.value }}</a>
+          <span *ngIf="!l.href" class="contact-item__value">{{ l.value }}</span>
+        </div>
+      </div>
+
+      <!-- <p class="line"><span class="prompt">$</span> <span class="cursor">_</span></p> -->
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© {{ year }} Harsh Madankar. Built with Angular, deployed on GitHub Pages.</p>
+  </footer>
+</section>

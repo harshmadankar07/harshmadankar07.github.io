@@ -1,0 +1,23 @@
+<header class="chrome" [class.scrolled]="scrolled">
+  <div class="chrome__bar">
+    <div class="chrome__dots" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="chrome__address">
+      <span class="lock">🔒</span>
+      <span class="url"><span class="dim">https://</span>harsh-madankar.dev</span>
+    </div>
+    <button class="chrome__menu-btn" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="tabs" [class.open]="menuOpen">
+    <button
+      *ngFor="let tab of tabs"
+      class="tab"
+      (click)="go(tab.id)">
+      <span class="tab__dot"></span>{{ tab.label }}
+    </button>
+  </nav>
+</header>

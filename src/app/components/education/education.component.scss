@@ -1,0 +1,67 @@
+.edu {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 50px 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 22px;
+
+  &__tag { font-family: var(--font-mono); color: var(--accent); font-size: 0.85rem; }
+  &__title {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 0;
+  }
+}
+
+.edu__list {
+  display: grid;
+  gap: 18px;
+}
+
+.edu-item {
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--info);
+  border-radius: 6px;
+  padding: 16px 18px;
+}
+
+.edu-item__degree {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin: 0 0 4px;
+}
+
+.edu-item__school {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  margin: 0 0 6px;
+}
+
+.edu-item__meta {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  margin: 0;
+}
+
+.edu-item__detail {
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  line-height: 1.55;
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .edu { grid-template-columns: 1fr; gap: 34px; }
+}

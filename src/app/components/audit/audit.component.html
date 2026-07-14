@@ -1,0 +1,29 @@
+<section id="audit" class="audit">
+  <div class="section-head">
+    <span class="section-head__tag">05</span>
+    <h2 class="section-head__title">audit<span class="ext">.report</span></h2>
+    <p class="section-head__sub">Scored the way I score my own work — not a marketing number.</p>
+  </div>
+
+  <div class="audit__grid">
+    <article class="audit-card" *ngFor="let a of audits">
+      <div class="ring-wrap">
+        <svg class="ring" viewBox="0 0 64 64" aria-hidden="true">
+          <circle class="ring__track" cx="32" cy="32" r="26"></circle>
+          <circle
+            class="ring__value"
+            cx="32" cy="32" r="26"
+            [attr.stroke-dasharray]="circumference"
+            [attr.stroke-dashoffset]="dashoffset(a.score)">
+          </circle>
+        </svg>
+        <div class="ring__score" aria-hidden="true">{{ a.score }}</div>
+      </div>
+
+      <div class="audit-card__body">
+        <h3>{{ a.category }}</h3>
+        <p>{{ a.detail }}</p>
+      </div>
+    </article>
+  </div>
+</section>

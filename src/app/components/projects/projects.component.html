@@ -1,0 +1,32 @@
+<section id="projects" class="proj">
+  <div class="section-head">
+    <span class="section-head__tag">03</span>
+    <h2 class="section-head__title">projects<span class="ext">.json</span></h2>
+    <p class="section-head__sub">Three objects. All shipped to production.</p>
+  </div>
+
+  <div class="proj__grid">
+    <article class="card" *ngFor="let p of projects; let i = index">
+      <div class="card__head">
+        <span class="card__index">[{{ i }}]</span>
+        <div>
+          <h3>
+            <a *ngIf="p.link" class="card__link" [href]="p.link" target="_blank" rel="noopener">{{ p.name }} ↗</a>
+            <ng-container *ngIf="!p.link">{{ p.name }}</ng-container>
+          </h3>
+          <span class="card__kind">{{ p.kind }}</span>
+        </div>
+      </div>
+
+      <p class="card__summary">{{ p.summary }}</p>
+
+      <ul class="card__bullets">
+        <li *ngFor="let b of p.bullets">{{ b }}</li>
+      </ul>
+
+      <div class="card__stack">
+        <span class="chip" *ngFor="let s of p.stack">{{ s }}</span>
+      </div>
+    </article>
+  </div>
+</section>
